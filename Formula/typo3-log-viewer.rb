@@ -16,7 +16,7 @@
 class Typo3LogViewer < Formula
   desc "Interactive viewer for TYPO3 log files"
   homepage "https://github.com/rolf-thomas/typo3-log-viewer"
-  version "0.13.0"
+  version "0.13.1"
   license "MIT"
 
   RELEASE_BASE = "https://github.com/rolf-thomas/typo3-log-viewer/releases/download/v#{version}".freeze
@@ -24,21 +24,21 @@ class Typo3LogViewer < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "#{RELEASE_BASE}/typo3-log-viewer-#{version}-macos-arm64.tar.gz"
-      sha256 "de3f227eac3152574d33b4d4f9ccba756800e51df9f6541424671e2b0e5c3271"
+      sha256 "8f728ef3f121bb949130872b03b02f2b95411e42ab67da26723bd21cf5d8b6ec"
     else
       url "#{RELEASE_BASE}/typo3-log-viewer-#{version}-macos-x86_64.tar.gz"
-      sha256 "a28230b119bdb27d358b3fb6fcc2955bfa6ec0cd400e8a0f5ae7fc60b74cf477"
+      sha256 "3424a2a76fdff19e5cf58f7943b41d677189f5044547c6ccb3f9e00633ea4868"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "#{RELEASE_BASE}/typo3-log-viewer-#{version}-linux-arm64.tar.gz"
-      sha256 "9bde8bfee988dfce94aa16864ea9ebe28bffb9db5236ea64ef2a2db4f73f1779"
+      sha256 "ee2c8a522261c8b115c1524bafa8cb999674d0c057ea049ccce92922032f967d"
     else
       # Statische musl-Binary für maximale Portabilität
       url "#{RELEASE_BASE}/typo3-log-viewer-#{version}-linux-x86_64-musl.tar.gz"
-      sha256 "395cd2609611eb2de485aaf9013418543e4af365e3e01e1bd45113a81270564b"
+      sha256 "4a2d19e54bc53fcbe1437243af096da5db5fe3b312262f4f25a428d1445451ad"
     end
   end
 
