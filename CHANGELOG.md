@@ -2,6 +2,10 @@
 
 Alle Änderungen an diesem Projekt sind in dieser Datei dokumentiert.
 
+## [0.13.1] – 2026-12-12
+
+- Abhängigkeiten aktualisiert (`cargo update`), darunter die TLS-Bibliotheken für die Update-Prüfung (`rustls` 0.23.49, `rustls-webpki` 0.103.17, `webpki-roots` 1.0.12, `url` 2.5.9).
+
 ## [0.13.0] – 2026-06-10
 
 - Markierung von in den letzten 24 Stunden geänderten Dateien im Dateibrowser
